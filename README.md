@@ -12,6 +12,4 @@ The Best Weather extension using [Dark Sky's Forecast.io API](https://developer.
 
 **Blog Post:** [TimLeland.com/weather-chrome-extension](http://timleland.com/weather-chrome-extension/)
 
-**Install Chrome:** [Link](https://chrome.google.com/webstore/detail/weather/iolcbmjhmpdheggkocibajddahbeiglb)
-
-**Install Opera:** [Link](https://addons.opera.com/en/extensions/details/weather-2/?display=en)
+**To Install:** [Chrome](https://chrome.google.com/webstore/detail/weather/iolcbmjhmpdheggkocibajddahbeiglb) or [Opera](https://addons.opera.com/en/extensions/details/weather-2/?display=en)
