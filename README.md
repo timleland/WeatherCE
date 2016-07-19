@@ -1,5 +1,5 @@
-####Weather Chrome Extension
-The Best Weather chrome extension using [Dark Sky's Forecast.io API](https://developer.forecast.io/)
+####Weather Extension (Chrome & Opera)
+The Best Weather extension using [Dark Sky's Forecast.io API](https://developer.forecast.io/)
 
 *Automatically locates and displays your current weather, hourly and 5 day forecast. The app icon will automatically update to your current temperature. Very easy to use!*
 
@@ -12,4 +12,4 @@ The Best Weather chrome extension using [Dark Sky's Forecast.io API](https://dev
 
 **Blog Post:** [TimLeland.com/weather-chrome-extension](http://timleland.com/weather-chrome-extension/)
 
-**To Install:** [Link](https://chrome.google.com/webstore/detail/weather/iolcbmjhmpdheggkocibajddahbeiglb)
+**To Install:** [Chrome](https://chrome.google.com/webstore/detail/weather/iolcbmjhmpdheggkocibajddahbeiglb) or [Opera](https://addons.opera.com/en/extensions/details/weather-2/?display=en)
